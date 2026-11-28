@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Emirhan Demir — QA Automation Engineer / SDET</title>
-  <meta name="description" content="QA Automation Engineer / SDET with 4+ years experience in banking and fintech test automation. Based in Wuppertal, Germany." />
+  <title>Emirhan Demir — QA Engineer · Test Analysis &amp; Automation</title>
+  <meta name="description" content="QA Engineer with 4 years of experience in banking QA (Garanti BBVA, Akbank) – test analysis, test design and test automation. Based in Wuppertal, Germany." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
@@ -494,12 +494,13 @@
   <section class="hero" id="about">
     <div class="hero-tag">open to work · wuppertal, germany</div>
     <h1 class="hero-name">Emirhan Demir</h1>
-    <p class="hero-role">QA Automation Engineer / SDET</p>
+    <p class="hero-role">QA Engineer – Test Analysis &amp; Automation</p>
     <p class="hero-desc">
-      4+ years building test automation frameworks for banking and fintech —
-      Garanti BBVA & Akbank. Specialized in Java-based automation with Selenium,
-      REST Assured, and Cucumber/BDD. Currently pursuing M.Sc. in Industrial
-      Engineering (IT & Digitalization) at Bergische Universität Wuppertal.
+      4 years of QA for two major banks — Garanti BBVA &amp; Akbank. I turn
+      requirements into test strategies, catch critical defects before go-live,
+      and build test automation with Java, Selenium, REST Assured and Cucumber/BDD.
+      Currently pursuing an M.Sc. in Industrial Engineering (IT &amp; Digitalization)
+      at Bergische Universität Wuppertal.
     </p>
     <div class="hero-btns">
       <a href="Emirhan_Demir_CV.pdf" download class="btn btn-primary">Download CV</a>
@@ -526,24 +527,25 @@
 
     <div class="project-card">
       <div class="project-header">
-        <span class="project-name">test-automation-framework</span>
+        <span class="project-name">qa-automation-showcase</span>
         <span class="badge badge-live">live</span>
       </div>
       <p class="project-desc">
-        Multi-module Maven project for API and UI test automation.
-        REST Assured for API, Selenium WebDriver with Page Object Model for UI,
-        running on Selenium Grid via Docker Compose, with parallel CI on GitHub Actions.
+        E-commerce test framework covering three layers — API, UI and database —
+        in one multi-module Maven project (JDK 21), with parallel CI on GitHub Actions
+        and Selenium Grid via Docker Compose.
       </p>
      <ul class="project-features">
-        <li>API Tests — REST Assured + JUnit 5 targeting DummyJSON API</li>
-        <li>UI Tests — Selenium WebDriver + Page Object Model on SauceDemo</li>
-        <li>CI/CD — GitHub Actions with Selenium Grid (parallel API + UI jobs)</li>
+        <li>UI Tests — login, cart and checkout flows on SauceDemo with Selenium WebDriver + Page Object Model</li>
+        <li>API Tests — product API tests with REST Assured + JUnit 5 (DummyJSON)</li>
+        <li>DB Tests — product and order data validation in PostgreSQL via Testcontainers</li>
+        <li>CI/CD — GitHub Actions with parallel API, UI and DB jobs</li>
         <li>Reporting — Allure reports auto-deployed to GitHub Pages</li>
         <li>Infrastructure — Docker Compose with Selenium Grid Hub + Chrome Node</li>
      </ul>
       <div class="project-links">
-        <a href="https://github.com/demiremirhan/test-automation-framework" target="_blank">→ GitHub repo</a>
-        <a href="https://demiremirhan.github.io/test-automation-framework" target="_blank">→ Live Allure report</a>
+        <a href="https://github.com/demiremirhan/qa-automation-showcase" target="_blank">→ GitHub repo</a>
+        <a href="https://demiremirhan.com/test-automation-framework/" target="_blank">→ Live Allure report</a>
       </div>
       <div class="tag-row">
         <span class="tag">Java</span>
@@ -555,6 +557,8 @@
         <span class="tag">Allure</span>
         <span class="tag">Docker</span>
         <span class="tag">Selenium Grid</span>
+        <span class="tag">Testcontainers</span>
+        <span class="tag">PostgreSQL</span>
       </div>
     </div>
 
@@ -569,15 +573,29 @@
         <div class="exp-dot"></div>
       </div>
       <div>
-        <div class="exp-role">QA Automation Engineer / SDET</div>
-        <div class="exp-company">Testinium Teknoloji → Garanti BBVA & Akbank</div>
-        <div class="exp-meta">Jun 2021 – Feb 2025 · Istanbul, Turkey · Full-time</div>
+        <div class="exp-role">Relocation to Germany &amp; Professional Development</div>
+        <div class="exp-meta">Apr 2025 – Mar 2026 · Germany</div>
         <ul class="exp-bullets">
-          <li>Designed and maintained Selenium/Java UI test frameworks with Cucumber/BDD</li>
-          <li>Built REST Assured API test suites covering functional and regression scenarios</li>
-          <li>Integrated test pipelines in Jenkins; migrated reporting to Allure</li>
+          <li>Intensive German language training, completed with the telc C1 certificate</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-line">
+        <div class="exp-dot"></div>
+      </div>
+      <div>
+        <div class="exp-role">Software Test Engineer</div>
+        <div class="exp-company">Testinium Teknoloji → Garanti BBVA &amp; Akbank</div>
+        <div class="exp-meta">Jun 2021 – Mar 2025 · Istanbul, Turkey (remote) · Full-time</div>
+        <ul class="exp-bullets">
+          <li>QA consultant in agile Scrum teams; owned test planning, test strategy and the test lifecycle</li>
+          <li>Designed and executed ~50 test cases per sprint from requirements and user stories (BDD/Gherkin)</li>
+          <li>Caught critical defects before go-live, e.g. a credit card application flow rejecting eligible customers</li>
+          <li>Tested REST and SOAP APIs with REST Assured, Postman, SoapUI and Karate; test data via TDM tools and SQL</li>
+          <li>Raised test automation to ~90% at Garanti BBVA and ~80% at Akbank (Selenium, Cucumber, Jenkins)</li>
           <li>Performed performance testing with JMeter and LoadRunner</li>
-          <li>Collaborated in Agile/Scrum teams using Jira for test management</li>
         </ul>
       </div>
     </div>
@@ -648,6 +666,8 @@
       <div class="skills-group-label">Tools</div>
       <div class="skills-row">
         <span class="skill-pill">Postman</span>
+        <span class="skill-pill">SoapUI</span>
+        <span class="skill-pill">Karate</span>
         <span class="skill-pill">JMeter</span>
         <span class="skill-pill">LoadRunner</span>
         <span class="skill-pill">Jira</span>
@@ -661,7 +681,7 @@
           <div class="cert-icon">📜</div>
           <div>
             <div class="cert-name">ISTQB Certified Tester Foundation Level (CTFL)</div>
-            <div class="cert-meta">Turkish Testing Board · 2021</div>
+            <div class="cert-meta">Turkish Testing Board · Feb 2024</div>
           </div>
         </div>
         <div class="cert-item">
